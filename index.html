@@ -985,9 +985,9 @@ tfoot td:last-child{color:var(--blue);font-size:17px}
         </div>
 
         <div class="field">
-          <label for="f-contact">카톡 ID 또는 연락처 <span class="req">*</span></label>
-          <input type="text" id="f-contact" name="contact" placeholder="예) 카톡 ID 또는 010-0000-0000" required>
-          <span class="sub-hint">전화 부담스러우시면 카톡 ID만 적어주셔도 카톡으로 답변드려요.</span>
+          <label for="f-contact">연락처 (전화번호) <span class="req">*</span></label>
+          <input type="tel" id="f-contact" name="contact" autocomplete="tel" inputmode="tel" placeholder="예: 010-1234-5678" required>
+          <span class="sub-hint">연락받으실 전화번호를 적어주세요. 담당자가 확인 후 바로 연락드립니다.</span>
         </div>
 
         <div class="field">
@@ -1007,7 +1007,7 @@ tfoot td:last-child{color:var(--blue);font-size:17px}
           <div class="body">
             <p>메가메디유학원(이하 ‘회사’)은 서비스 제공을 위해 아래와 같이 개인정보를 수집·이용합니다.</p>
             <h4>1. 개인정보 수집 항목</h4>
-            <p>수집 항목: 지원자 구분, 이름(또는 호칭), 영어 성적 여부, 카카오톡 ID 또는 연락처, 궁금한 점<br>
+            <p>수집 항목: 지원자 구분, 이름(또는 호칭), 영어 성적 여부, 연락처(전화번호), 궁금한 점<br>
             (상담을 위해 자발적으로 알려주신 경우에 한해 부모/보호자 연락처, 건강 정보, 기타 상담 관련 정보가 포함될 수 있습니다)</p>
             <h4>2. 개인정보 수집 목적</h4>
             <p>유학 상담 및 진학 컨설팅 제공 / 입학 지원 서류 안내 및 관리 / 이벤트 및 프로그램 안내, 공지 사항 전달 / 서비스 개선 및 고객 관리</p>
@@ -1637,7 +1637,7 @@ tfoot td:last-child{color:var(--blue);font-size:17px}
       '지원자 구분: ' + (role || '-'),
       '이름: ' + (name || '-'),
       '영어 성적 여부: ' + (english || '-'),
-      '카톡 ID 또는 연락처: ' + contact,
+      '연락처(전화번호): ' + contact,
       '궁금한 점: ' + (question || '-'),
       '',
       '※ 개인정보 수집 및 이용에 동의함'
@@ -1667,7 +1667,7 @@ tfoot td:last-child{color:var(--blue);font-size:17px}
       var question = elQuestion.value.trim();
 
       var missing = [];
-      if (!contact) missing.push('카톡 ID 또는 연락처');
+      if (!contact) missing.push('연락처 (전화번호)');
       if (!elConsent.checked) missing.push('개인정보 수집 및 이용 동의');
 
       if (missing.length){
@@ -1675,8 +1675,7 @@ tfoot td:last-child{color:var(--blue);font-size:17px}
         return;
       }
 
-      /* Web3Forms 스펙: access_key 필수. email은 답장 받을 주소(Reply-To)로 쓰입니다.
-         연락처 칸에 이메일 주소를 적어준 경우에만 email로도 함께 보냅니다. */
+      /* Web3Forms 스펙: access_key 필수. */
       var payload = {
         access_key: WEB3FORMS_ACCESS_KEY,
         subject: FORM_SUBJECT,
@@ -1685,10 +1684,9 @@ tfoot td:last-child{color:var(--blue);font-size:17px}
         '지원자 구분': role || '미선택',
         '이름': name || '미입력',
         '영어 성적 여부': english || '미선택',
-        '카톡 ID 또는 연락처': contact,
+        '연락처(전화번호)': contact,
         '궁금한 점': question || '(없음)'
       };
-      if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact)) payload.email = contact;
 
       var btnLabel = submitBtn.textContent;
       submitBtn.disabled = true;
