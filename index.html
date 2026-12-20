@@ -107,6 +107,8 @@ ul{margin:0;padding:0;list-style:none}
 .btn--ghost:hover{background:rgba(255,255,255,.16)}
 .btn--outline{background:#fff;color:var(--ink);border-color:var(--line);box-shadow:var(--shadow-sm)}
 .btn--outline:hover{border-color:var(--blue);color:var(--blue)}
+.btn--kakao{background:#fee500;color:#191919;box-shadow:0 10px 24px rgba(254,229,0,.28)}
+.btn--kakao:hover{background:#f5dc00}
 .btn svg{width:18px;height:18px;flex:none}
 
 /* ============ 헤더 ============ */
@@ -164,6 +166,15 @@ ul{margin:0;padding:0;list-style:none}
 .is-solid .header-tel{color:var(--ink);border-color:var(--line);background:#fff}
 .is-solid .header-tel:hover{border-color:var(--blue);color:var(--blue)}
 .header-tel svg{width:15px;height:15px}
+.header-kakao{
+  display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:15px;
+  color:#191919;background:#fee500;padding:10px 18px;border-radius:999px;
+  border:1px solid #fee500;box-shadow:0 8px 20px rgba(254,229,0,.22);
+  transition:background-color .2s ease, transform .18s ease;
+}
+.header-kakao:hover{background:#f5dc00;transform:translateY(-2px)}
+.header-kakao svg{width:17px;height:17px}
+.is-solid .header-kakao{border-color:#f0d800}
 
 .menu-toggle{
   display:none;align-items:center;justify-content:center;
@@ -513,6 +524,86 @@ tfoot td:last-child{color:var(--blue);font-size:17px}
 .form-status.error{color:#d33b3b}
 .form-status a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 
+/* ============ 1분 무료 입학 상담 (Hero·실적 바로 아래) ============ */
+.inquiry{
+  background:
+    radial-gradient(760px 380px at 88% 0%, rgba(31,102,240,.10), transparent 60%),
+    linear-gradient(180deg,#f7f9fd 0%,#eef3fb 100%);
+  border-bottom:1px solid var(--line);
+}
+.inquiry-grid{display:grid;grid-template-columns:.86fr 1.14fr;gap:52px;align-items:start}
+.inquiry-badge{
+  display:inline-flex;align-items:center;gap:9px;
+  padding:7px 15px 7px 8px;border-radius:999px;background:#fff;border:1px solid var(--line);
+  font-size:13.5px;font-weight:700;color:var(--blue);box-shadow:var(--shadow-sm);
+}
+.inquiry-badge b{
+  display:inline-grid;place-items:center;min-width:34px;height:26px;padding:0 8px;border-radius:999px;
+  background:var(--blue);color:#fff;font-size:12.5px;letter-spacing:0;
+}
+.inquiry-copy h2{font-size:clamp(27px,3.2vw,40px);letter-spacing:-.03em;margin:16px 0 16px}
+.inquiry-copy .lead{font-size:16.5px;color:var(--body);max-width:460px}
+.inquiry-copy .lead strong{color:var(--ink);font-weight:700}
+.inquiry-points{display:grid;gap:11px;margin-top:24px}
+.inquiry-points li{display:flex;gap:10px;font-size:15px;color:var(--body);line-height:1.55}
+.inquiry-points li svg{flex:none;width:19px;height:19px;margin-top:3px;color:var(--blue)}
+.inquiry-points li b{color:var(--ink);font-weight:700}
+.inquiry-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.inquiry .form-card{width:100%;padding:34px 34px 30px}
+.form-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.form-head h3{margin:0;font-size:22px}
+.form-kakao{
+  display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:999px;
+  background:#fee500;color:#191919;font-size:13.5px;font-weight:800;
+  transition:background-color .18s ease;
+}
+.form-kakao:hover{background:#f5dc00}
+.form-kakao svg{width:15px;height:15px}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.field .opt{font-weight:500;color:var(--muted);font-size:12.5px;margin-left:4px}
+.field select{
+  width:100%;padding:13px 42px 13px 15px;border:1px solid var(--line);border-radius:10px;
+  font:inherit;font-size:15px;color:var(--ink);background-color:#fbfcfe;
+  appearance:none;-webkit-appearance:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%236b7d93' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 14px center;
+  transition:border-color .18s ease, background-color .18s ease, box-shadow .18s ease;
+}
+.field select:focus{outline:none;border-color:var(--blue);background-color:#fff;box-shadow:0 0 0 4px rgba(31,102,240,.12)}
+.field .sub-hint{display:block;margin-top:7px;font-size:13px;color:var(--muted);line-height:1.5}
+.field .sub-hint b{color:var(--blue);font-weight:700}
+.field .choice-row{display:flex;flex-wrap:wrap;gap:8px}
+.field .choice{position:relative;flex:1 1 0;min-width:130px}
+.field .choice input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
+.field .choice label{
+  display:flex;align-items:center;justify-content:center;gap:7px;margin:0;
+  padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:#fbfcfe;
+  font-size:14.5px;font-weight:600;color:var(--body);cursor:pointer;text-align:center;
+  transition:border-color .18s ease, background-color .18s ease, color .18s ease, box-shadow .18s ease;
+}
+.field .choice label::before{
+  content:"";width:16px;height:16px;border-radius:50%;border:1.5px solid #b9c4d4;flex:none;
+  transition:border-color .18s ease, border-width .18s ease;
+}
+.field .choice input:checked + label{border-color:var(--blue);background:var(--blue-soft);color:var(--blue);font-weight:700;box-shadow:inset 0 0 0 1px var(--blue)}
+.field .choice input:checked + label::before{border-color:var(--blue);border-width:5px}
+.field .choice input:focus-visible + label{outline:3px solid var(--blue);outline-offset:2px}
+.inquiry .form-card .btn--primary{padding:16px;font-size:16px}
+
+/* 하단 연락처 섹션 */
+.contact-side{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);
+  border-radius:var(--radius-lg);padding:34px 32px;
+}
+.contact-side h3{color:#fff;font-size:21px;margin-bottom:10px}
+.contact-side p{color:rgba(255,255,255,.72);font-size:15px;line-height:1.7}
+.contact-side .contact-actions{display:flex;flex-direction:column;gap:10px;margin-top:24px}
+.contact-side .contact-actions .btn{width:100%}
+.contact-side .btn--outline{background:#fff;border-color:transparent}
+.contact-side .btn--tel{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.32)}
+.contact-side .btn--tel:hover{background:rgba(255,255,255,.16)}
+.contact-side small{display:block;margin-top:16px;font-size:13px;color:rgba(255,255,255,.58);line-height:1.6}
+
 /* ============ 푸터 ============ */
 .site-footer{background:var(--bg-soft);border-top:1px solid var(--line);padding:56px 0 0;font-size:14.5px}
 .footer-top{display:grid;grid-template-columns:1.1fr 1.9fr;gap:48px;padding-bottom:38px}
@@ -541,16 +632,19 @@ tfoot td:last-child{color:var(--blue);font-size:17px}
 .mobile-bar{
   display:none;position:fixed;left:0;right:0;bottom:0;z-index:98;
   background:rgba(255,255,255,.97);backdrop-filter:blur(10px);
-  border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));
-  gap:10px;
+  border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom));
+  gap:8px;
 }
 .mobile-bar a{
-  flex:1;display:inline-flex;align-items:center;justify-content:center;gap:8px;
-  padding:13px;border-radius:12px;font-weight:700;font-size:15px;
+  flex:1 1 0;display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  padding:12px 6px;border-radius:12px;font-weight:800;font-size:14px;letter-spacing:-.02em;
+  white-space:nowrap;
 }
-.mobile-bar .call{background:var(--blue);color:#fff}
-.mobile-bar .msg{background:var(--bg-soft-2);color:var(--ink)}
-.mobile-bar svg{width:17px;height:17px}
+.mobile-bar .kakao{background:#fee500;color:#191919;flex:1.15}
+.mobile-bar .kakao:hover{background:#f5dc00}
+.mobile-bar .msg{background:var(--blue);color:#fff;flex:1.15}
+.mobile-bar .call{background:var(--bg-soft-2);color:var(--ink)}
+.mobile-bar svg{width:16px;height:16px;flex:none}
 
 /* ============ 공지 팝업 (실사이트와 동일한 2종) ============ */
 .mm-popup-layer{
@@ -590,6 +684,7 @@ tfoot td:last-child{color:var(--blue);font-size:17px}
 
 /* ============ 반응형 ============ */
 @media (max-width:1080px){
+  .inquiry-grid{grid-template-columns:1fr;gap:34px}
   .hero-in{grid-template-columns:1fr;gap:52px}
   .hero-visual{max-width:440px;margin:0 auto;width:100%}
   .stat-float{left:0}
@@ -603,6 +698,7 @@ tfoot td:last-child{color:var(--blue);font-size:17px}
 }
 @media (max-width:900px){
   .nav,.header-cta{display:none}
+  .inquiry .form-card{padding:28px 24px}
   .menu-toggle{display:inline-flex;margin-left:auto}
   :root{--header-h:66px}
   .brand img{height:38px}
@@ -626,6 +722,11 @@ tfoot td:last-child{color:var(--blue);font-size:17px}
 }
 @media (max-width:640px){
   .wrap{padding:0 20px}
+  .field-row{grid-template-columns:1fr}
+  .inquiry-cta .btn{flex:1 1 100%}
+  .hero-actions .btn{flex:1 1 100%}
+  .mobile-bar a{font-size:13.5px;padding:12px 4px;gap:5px}
+  .mobile-bar .call span{display:none}
   .hero{padding:calc(var(--header-h) + 48px) 0 64px}
   .card-grid{grid-template-columns:1fr;gap:14px}
   .about-card{display:flex;align-items:flex-start;gap:16px;padding:22px 20px}
@@ -690,6 +791,10 @@ tfoot td:last-child{color:var(--blue);font-size:17px}
     </nav>
 
     <div class="header-cta">
+      <a class="header-kakao" href="https://pf.kakao.com/_KxgibG/chat" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.5 2 10.8c0 2.7 1.7 5.1 4.3 6.6-.2.8-.8 2.3-.9 2.6-.2.5.2.5.4.4.2-.1 2.8-1.9 3.9-2.6.7.1 1.5.2 2.3.2 5.5 0 10-3.5 10-7.8S17.5 3 12 3Z"/></svg>
+        카톡 상담
+      </a>
       <a class="header-tel" href="tel:07080801522">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.4 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
         070-8080-1522
@@ -716,7 +821,12 @@ tfoot td:last-child{color:var(--blue);font-size:17px}
   <h3>더 보기</h3>
   <a href="https://blog.naver.com/consultingsolution" target="_blank" rel="noopener noreferrer">유학원블로그</a>
   <a href="#contact">문의하기</a>
-  <a class="btn btn--primary" href="tel:07080801522">전화 상담 070-8080-1522</a>
+  <a class="btn btn--kakao" href="https://pf.kakao.com/_KxgibG/chat" target="_blank" rel="noopener noreferrer">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.5 2 10.8c0 2.7 1.7 5.1 4.3 6.6-.2.8-.8 2.3-.9 2.6-.2.5.2.5.4.4.2-.1 2.8-1.9 3.9-2.6.7.1 1.5.2 2.3.2 5.5 0 10-3.5 10-7.8S17.5 3 12 3Z"/></svg>
+    카카오톡으로 바로 물어보기
+  </a>
+  <a class="btn btn--primary" href="#contact">1분 무료 상담 신청</a>
+  <a class="btn btn--outline" href="tel:07080801522">전화 상담 070-8080-1522</a>
 </div>
 
 <main>
@@ -751,11 +861,18 @@ tfoot td:last-child{color:var(--blue);font-size:17px}
       </div>
 
       <div class="hero-actions">
-        <a class="btn btn--primary" href="tel:07080801522">
+        <a class="btn btn--kakao" href="https://pf.kakao.com/_KxgibG/chat" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.5 2 10.8c0 2.7 1.7 5.1 4.3 6.6-.2.8-.8 2.3-.9 2.6-.2.5.2.5.4.4.2-.1 2.8-1.9 3.9-2.6.7.1 1.5.2 2.3.2 5.5 0 10-3.5 10-7.8S17.5 3 12 3Z"/></svg>
+          카카오톡으로 바로 물어보기
+        </a>
+        <a class="btn btn--primary" href="#contact">
+          1분 무료 상담 신청
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+        </a>
+        <a class="btn btn--ghost" href="tel:07080801522">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.4 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
           전화 상담 070-8080-1522
         </a>
-        <a class="btn btn--ghost" href="#contact">온라인 문의하기</a>
       </div>
     </div>
 
@@ -795,6 +912,118 @@ tfoot td:last-child{color:var(--blue);font-size:17px}
         <p class="v">영어 의학교육</p>
         <p class="n">외국인 교수진 · 영어 시험 응시</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== 1분 무료 입학 상담 (Hero·핵심 4대 지표 바로 아래) ==================== -->
+<section class="section inquiry" id="contact">
+  <div class="wrap inquiry-grid">
+    <div class="inquiry-copy">
+      <span class="inquiry-badge"><b>1분</b> 온라인 무료 상담</span>
+      <h2>1분이면 충분합니다.<br>궁금한 것만 남겨주세요</h2>
+      <p class="lead">카자흐스탄 국립의대 입학·유학경비·기숙사가 궁금하시면 <strong>옆의 4칸만</strong> 남겨주세요. 담당자가 빠르게 답변드립니다.</p>
+      <ul class="inquiry-points">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>2027학년도 1월 입학</b> · 원서 접수중</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>학업지속률 <b>약 95%</b> · 입학 성공률 <b>100%</b> (응시생 24명 전원)</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>유학경비 <b>연 1,642만 원</b> (등록금·기숙사·왕복항공·식비·생활비 전부 포함) · 6년 총 9,852만 원</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>영어 성적이 아직 없어도 상담 가능합니다.</span></li>
+      </ul>
+      <div class="inquiry-cta">
+        <a class="btn btn--kakao" href="https://pf.kakao.com/_KxgibG/chat" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.5 2 10.8c0 2.7 1.7 5.1 4.3 6.6-.2.8-.8 2.3-.9 2.6-.2.5.2.5.4.4.2-.1 2.8-1.9 3.9-2.6.7.1 1.5.2 2.3.2 5.5 0 10-3.5 10-7.8S17.5 3 12 3Z"/></svg>
+          카카오톡으로 바로 물어보기
+        </a>
+        <a class="btn btn--outline" href="tel:07080801522">전화 상담 070-8080-1522</a>
+      </div>
+    </div>
+
+    <div class="form-card">
+      <div class="form-head">
+        <h3>1분 무료 입학 상담</h3>
+        <a class="form-kakao" href="https://pf.kakao.com/_KxgibG/chat" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.5 2 10.8c0 2.7 1.7 5.1 4.3 6.6-.2.8-.8 2.3-.9 2.6-.2.5.2.5.4.4.2-.1 2.8-1.9 3.9-2.6.7.1 1.5.2 2.3.2 5.5 0 10-3.5 10-7.8S17.5 3 12 3Z"/></svg>
+          카톡으로 바로 묻기
+        </a>
+      </div>
+      <p class="hint">별표(*) 항목만 적어주셔도 접수됩니다. 남겨주신 연락처로 담당자가 안내해 드립니다.</p>
+
+      <!-- EDIT: 아래 form은 Web3Forms(https://api.web3forms.com/submit)로 웹에서 바로 접수됩니다.
+           ① 수신 메일 주소 : Web3Forms 계정에 등록된 주소(megamedi_contact@naver.com)로 갑니다. 바꾸려면 Web3Forms에서 주소를 추가하고
+              스크립트의 FALLBACK_MAIL(네트워크 실패 시 안내용)도 함께 고치면 됩니다.
+           ② 접수 키 : 스크립트의 WEB3FORMS_ACCESS_KEY (Public Access Key)
+           ③ 내신·수능 등급 같은 성적 입력 항목은 넣지 않습니다. (대표님 지시) -->
+      <form id="inquiryForm" novalidate>
+        <div class="field">
+          <label for="f-role">지원자 구분 / 이름 <span class="opt">선택</span></label>
+          <div class="field-row">
+            <select id="f-role" name="role" aria-label="지원자 구분">
+              <option value="">구분 선택 (예: 고3, 학부모)</option>
+              <option value="고3 (현역)">고3 (현역)</option>
+              <option value="N수 · 재수생">N수 · 재수생</option>
+              <option value="검정고시 · 기타">검정고시 · 기타</option>
+              <option value="학부모">학부모</option>
+              <option value="편입 준비">편입 준비</option>
+            </select>
+            <input type="text" id="f-name" name="name" autocomplete="name" placeholder="이름 (또는 호칭)">
+          </div>
+        </div>
+
+        <div class="field">
+          <label id="f-english-label">영어 성적 여부 <span class="opt">선택</span></label>
+          <div class="choice-row" role="radiogroup" aria-labelledby="f-english-label">
+            <div class="choice">
+              <input type="radio" id="f-eng-yes" name="english" value="보유 중">
+              <label for="f-eng-yes">보유 중</label>
+            </div>
+            <div class="choice">
+              <input type="radio" id="f-eng-no" name="english" value="준비 중 · 아직 없음">
+              <label for="f-eng-no">준비 중 · 아직 없음</label>
+            </div>
+          </div>
+          <span class="sub-hint"><b>영어 성적이 아직 없어도 상담 가능합니다.</b></span>
+        </div>
+
+        <div class="field">
+          <label for="f-contact">카톡 ID 또는 연락처 <span class="req">*</span></label>
+          <input type="text" id="f-contact" name="contact" placeholder="예) 카톡 ID 또는 010-0000-0000" required>
+          <span class="sub-hint">전화 부담스러우시면 카톡 ID만 적어주셔도 카톡으로 답변드려요.</span>
+        </div>
+
+        <div class="field">
+          <label for="f-question">궁금한 점 <span class="opt">선택</span></label>
+          <input type="text" id="f-question" name="question" placeholder="예) 등록금, 기숙사, 입학 일정">
+        </div>
+
+        <div class="consent">
+          <input type="checkbox" id="f-consent" name="consent" required>
+          <label for="f-consent" style="font-weight:500;margin:0;color:var(--body);font-size:14px">
+            개인정보 수집 및 이용에 동의합니다. (필수)
+          </label>
+        </div>
+
+        <details class="privacy" id="privacyText">
+          <summary>개인정보 수집·이용 동의서 전문 보기</summary>
+          <div class="body">
+            <p>메가메디유학원(이하 ‘회사’)은 서비스 제공을 위해 아래와 같이 개인정보를 수집·이용합니다.</p>
+            <h4>1. 개인정보 수집 항목</h4>
+            <p>수집 항목: 지원자 구분, 이름(또는 호칭), 영어 성적 여부, 카카오톡 ID 또는 연락처, 궁금한 점<br>
+            (상담을 위해 자발적으로 알려주신 경우에 한해 부모/보호자 연락처, 건강 정보, 기타 상담 관련 정보가 포함될 수 있습니다)</p>
+            <h4>2. 개인정보 수집 목적</h4>
+            <p>유학 상담 및 진학 컨설팅 제공 / 입학 지원 서류 안내 및 관리 / 이벤트 및 프로그램 안내, 공지 사항 전달 / 서비스 개선 및 고객 관리</p>
+            <h4>3. 개인정보 이용 기간</h4>
+            <p>수집·이용 목적 달성 시까지, 단 관련 법령에 따라 보존이 필요한 경우에는 법령에서 정한 기간 동안 보관</p>
+            <h4>4. 개인정보 제공</h4>
+            <p>회사는 원칙적으로 개인정보를 외부에 제공하지 않습니다. 단, 학생이 지원하는 해외 대학 또는 관련 기관에
+            입학 지원 및 행정 업무를 위해 필요한 경우에 한하여 제공될 수 있습니다.</p>
+            <h4>5. 동의 거부 권리 및 불이익</h4>
+            <p>이용자는 개인정보 제공에 동의하지 않을 권리가 있으며, 동의 거부 시 일부 서비스 이용이 제한될 수 있습니다.</p>
+          </div>
+        </details>
+
+        <button type="submit" class="btn btn--primary">1분 상담 신청하기</button>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
     </div>
   </div>
 </section>
@@ -1148,18 +1377,29 @@ tfoot td:last-child{color:var(--blue);font-size:17px}
   </div>
 </section>
 
-<!-- ==================== 문의하기 ==================== -->
-<section class="section contact" id="contact">
+<!-- ==================== 연락처 (전화·카톡·이메일·블로그·오시는 길) ==================== -->
+<section class="section contact" id="contact-info">
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow" style="color:#8ab4ff">Contact</p>
-      <h2>문의하기</h2>
-      <p>모든 문의는 소중히 여기며, 친절하게 안내해 드리겠습니다.</p>
+      <h2>연락처 안내</h2>
+      <p>카카오톡·전화·이메일로도 편하게 문의하실 수 있습니다. 온라인 상담 신청은 페이지 위쪽 ‘1분 무료 입학 상담’에서 바로 하실 수 있습니다.</p>
     </div>
 
     <div class="contact-grid">
       <div class="contact-info">
         <h3>대표번호 : 070-8080-1522</h3>
+
+        <div class="contact-line">
+          <span class="ic">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.5 2 10.8c0 2.7 1.7 5.1 4.3 6.6-.2.8-.8 2.3-.9 2.6-.2.5.2.5.4.4.2-.1 2.8-1.9 3.9-2.6.7.1 1.5.2 2.3.2 5.5 0 10-3.5 10-7.8S17.5 3 12 3Z"/></svg>
+          </span>
+          <div>
+            <span class="lb">KakaoTalk</span>
+            <a href="https://pf.kakao.com/_KxgibG/chat" target="_blank" rel="noopener noreferrer">카카오톡으로 바로 물어보기</a>
+            <small>전화가 부담스러우시면 카톡으로 편하게 물어보세요</small>
+          </div>
+        </div>
 
         <div class="contact-line">
           <span class="ic">
@@ -1205,70 +1445,21 @@ tfoot td:last-child{color:var(--blue);font-size:17px}
         </div>
       </div>
 
-      <div class="form-card">
-        <h3>온라인 상담 신청</h3>
-        <p class="hint">남겨주신 연락처로 담당자가 안내해 드립니다.</p>
-
-        <!-- EDIT: 아래 form은 Web3Forms(https://api.web3forms.com/submit)로 웹에서 바로 접수됩니다.
-             ① 수신 메일 주소 : Web3Forms 계정에 등록된 주소로 갑니다. 바꾸려면 Web3Forms에서 주소를 추가하고
-                스크립트의 FALLBACK_MAIL(네트워크 실패 시 안내용)도 함께 고치면 됩니다.
-             ② 접수 키 : 스크립트의 WEB3FORMS_ACCESS_KEY (Public Access Key) -->
-        <form id="inquiryForm" novalidate>
-          <div class="field">
-            <label for="f-name">성명 <span class="req">*</span></label>
-            <input type="text" id="f-name" name="name" autocomplete="name" placeholder="이름을 입력해 주세요" required>
-          </div>
-
-          <div class="field">
-            <label for="f-email">이메일 <span class="req">*</span></label>
-            <input type="email" id="f-email" name="email" autocomplete="email" placeholder="example@email.com" required>
-          </div>
-
-          <div class="field">
-            <label for="f-phone1">연락처 <span class="req">*</span></label>
-            <div class="phone-row">
-              <input type="tel" id="f-phone1" name="phone1" inputmode="numeric" maxlength="3" aria-label="연락처 앞자리" placeholder="010" required>
-              <span aria-hidden="true">-</span>
-              <input type="tel" id="f-phone2" name="phone2" inputmode="numeric" maxlength="4" aria-label="연락처 가운데 자리" placeholder="0000">
-              <span aria-hidden="true">-</span>
-              <input type="tel" id="f-phone3" name="phone3" inputmode="numeric" maxlength="4" aria-label="연락처 뒷자리" placeholder="0000">
-            </div>
-          </div>
-
-          <div class="field">
-            <label for="f-message">문의내용 <span class="req">*</span></label>
-            <textarea id="f-message" name="message" placeholder="상담받고 싶은 내용을 자유롭게 적어 주세요." required></textarea>
-          </div>
-
-          <div class="consent">
-            <input type="checkbox" id="f-consent" name="consent" required>
-            <label for="f-consent" style="font-weight:500;margin:0;color:var(--body);font-size:14px">
-              개인정보 수집 및 이용에 동의합니다. (필수)
-            </label>
-          </div>
-
-          <details class="privacy" id="privacyText">
-            <summary>개인정보 수집·이용 동의서 전문 보기</summary>
-            <div class="body">
-              <p>메가메디유학원(이하 ‘회사’)은 서비스 제공을 위해 아래와 같이 개인정보를 수집·이용합니다.</p>
-              <h4>1. 개인정보 수집 항목</h4>
-              <p>필수 항목: 이름, 생년월일, 성별, 연락처(전화번호, 이메일), 주소, 학교/학년, 유학 희망 국가 및 전공<br>
-              선택 항목: 부모/보호자 연락처, 건강 정보, 기타 상담 관련 정보</p>
-              <h4>2. 개인정보 수집 목적</h4>
-              <p>유학 상담 및 진학 컨설팅 제공 / 입학 지원 서류 안내 및 관리 / 이벤트 및 프로그램 안내, 공지 사항 전달 / 서비스 개선 및 고객 관리</p>
-              <h4>3. 개인정보 이용 기간</h4>
-              <p>수집·이용 목적 달성 시까지, 단 관련 법령에 따라 보존이 필요한 경우에는 법령에서 정한 기간 동안 보관</p>
-              <h4>4. 개인정보 제공</h4>
-              <p>회사는 원칙적으로 개인정보를 외부에 제공하지 않습니다. 단, 학생이 지원하는 해외 대학 또는 관련 기관에
-              입학 지원 및 행정 업무를 위해 필요한 경우에 한하여 제공될 수 있습니다.</p>
-              <h4>5. 동의 거부 권리 및 불이익</h4>
-              <p>이용자는 개인정보 제공에 동의하지 않을 권리가 있으며, 동의 거부 시 일부 서비스 이용이 제한될 수 있습니다.</p>
-            </div>
-          </details>
-
-          <button type="submit" class="btn btn--primary">문의 접수하기</button>
-          <p class="form-status" id="formStatus" role="status"></p>
-        </form>
+      <div class="contact-side">
+        <h3>가장 빠른 상담 방법</h3>
+        <p>전화가 부담스러우시면 <b style="color:#fff">카카오톡으로 바로 물어보세요.</b> 온라인 상담 신청서를 남겨주시면 담당자가 순서대로 연락드립니다.</p>
+        <div class="contact-actions">
+          <a class="btn btn--kakao" href="https://pf.kakao.com/_KxgibG/chat" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.5 2 10.8c0 2.7 1.7 5.1 4.3 6.6-.2.8-.8 2.3-.9 2.6-.2.5.2.5.4.4.2-.1 2.8-1.9 3.9-2.6.7.1 1.5.2 2.3.2 5.5 0 10-3.5 10-7.8S17.5 3 12 3Z"/></svg>
+            카카오톡으로 바로 물어보기
+          </a>
+          <a class="btn btn--primary" href="#contact">
+            1분 무료 상담 신청서 작성
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+          </a>
+          <a class="btn btn--tel" href="tel:07080801522">전화 상담 070-8080-1522</a>
+        </div>
+        <small>카카오톡 채널 검색창에서 “메가메디”로도 찾으실 수 있습니다.</small>
       </div>
     </div>
   </div>
@@ -1283,6 +1474,10 @@ tfoot td:last-child{color:var(--blue);font-size:17px}
         <img src="assets/logo.png" alt="MEGAMEDI 메가메디">
         <p>카자흐스탄 국립의대 공식 협력 유학원<br>한국에서 글로벌 의사가 되는 길, 메가메디가 함께합니다.</p>
         <div class="footer-sns">
+          <a href="https://pf.kakao.com/_KxgibG/chat" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.5 2 10.8c0 2.7 1.7 5.1 4.3 6.6-.2.8-.8 2.3-.9 2.6-.2.5.2.5.4.4.2-.1 2.8-1.9 3.9-2.6.7.1 1.5.2 2.3.2 5.5 0 10-3.5 10-7.8S17.5 3 12 3Z"/></svg>
+            카카오톡 상담
+          </a>
           <a href="https://blog.naver.com/consultingsolution" target="_blank" rel="noopener noreferrer">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 3H8a5 5 0 0 0-5 5v8a5 5 0 0 0 5 5h1l3 3v-3h1a5 5 0 0 0 5-5V8a5 5 0 0 0-5-5Z" opacity=".18"/><path d="M16 3H8a5 5 0 0 0-5 5v8a5 5 0 0 0 5 5h1l3 3v-3h1a5 5 0 0 0 5-5V8a5 5 0 0 0-5-5Zm-7.6 12.4H7.1V8.6h1.3v6.8Zm6.3 0h-1.2l-2.4-3.6-1-1.6v5.2H8.8V8.6h1.3l2.4 3.6 1 1.6V8.6h1.2v6.8Z"/></svg>
             공식 네이버 블로그
@@ -1318,11 +1513,15 @@ tfoot td:last-child{color:var(--blue);font-size:17px}
 
 <!-- 모바일 하단 고정 바 -->
 <div class="mobile-bar">
+  <a class="kakao" href="https://pf.kakao.com/_KxgibG/chat" target="_blank" rel="noopener noreferrer">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.5 2 10.8c0 2.7 1.7 5.1 4.3 6.6-.2.8-.8 2.3-.9 2.6-.2.5.2.5.4.4.2-.1 2.8-1.9 3.9-2.6.7.1 1.5.2 2.3.2 5.5 0 10-3.5 10-7.8S17.5 3 12 3Z"/></svg>
+    카톡 상담
+  </a>
+  <a class="msg" href="#contact">1분 상담 신청</a>
   <a class="call" href="tel:07080801522">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.4 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
-    전화 상담
+    <span>전화</span>
   </a>
-  <a class="msg" href="#contact">온라인 문의</a>
 </div>
 
 <!-- ==================== 공지 팝업 2종 (실사이트 megamedi.co.kr 과 동일) ==================== -->
@@ -1403,21 +1602,23 @@ tfoot td:last-child{color:var(--blue);font-size:17px}
   var FORM_ENDPOINT = 'https://api.web3forms.com/submit';
   var WEB3FORMS_ACCESS_KEY = '34d07ad6-c58e-4b6d-81b2-e107c875eeb8';
   var FALLBACK_MAIL = 'megamedi_contact@naver.com';
-  var FORM_SUBJECT = '[메가메디 홈페이지] 새 온라인 상담 문의';
+  var FORM_SUBJECT = '[메가메디 홈페이지] 1분 무료 입학 상담 신청';
   var FROM_NAME = '메가메디 홈페이지';
 
   var form = document.getElementById('inquiryForm');
   var status = document.getElementById('formStatus');
   var submitBtn = form ? form.querySelector('button[type="submit"]') : null;
+  var elRole = document.getElementById('f-role');
   var elName = document.getElementById('f-name');
-  var elEmail = document.getElementById('f-email');
-  var elP1 = document.getElementById('f-phone1');
-  var elP2 = document.getElementById('f-phone2');
-  var elP3 = document.getElementById('f-phone3');
-  var elMsg = document.getElementById('f-message');
+  var elContact = document.getElementById('f-contact');
+  var elQuestion = document.getElementById('f-question');
   var elConsent = document.getElementById('f-consent');
 
-  var digits = function(el){ return (el.value || '').replace(/[^0-9]/g, ''); };
+  /* 선택한 '영어 성적 여부' 라디오 값 (선택 안 하면 빈 문자열) */
+  var englishValue = function(){
+    var checked = form ? form.querySelector('input[name="english"]:checked') : null;
+    return checked ? checked.value : '';
+  };
 
   var showStatus = function(text, isError){
     status.textContent = text;
@@ -1431,14 +1632,13 @@ tfoot td:last-child{color:var(--blue);font-size:17px}
   };
 
   /* 네트워크 실패 시에만 쓰는 예비 안내 (메일 앱으로 직접 보내기) */
-  var showMailFallback = function(name, email, phone, message){
+  var showMailFallback = function(role, name, english, contact, question){
     var body = [
-      '성명: ' + name,
-      '이메일: ' + email,
-      '연락처: ' + phone,
-      '',
-      '문의내용:',
-      message,
+      '지원자 구분: ' + (role || '-'),
+      '이름: ' + (name || '-'),
+      '영어 성적 여부: ' + (english || '-'),
+      '카톡 ID 또는 연락처: ' + contact,
+      '궁금한 점: ' + (question || '-'),
       '',
       '※ 개인정보 수집 및 이용에 동의함'
     ].join('\n');
@@ -1460,16 +1660,14 @@ tfoot td:last-child{color:var(--blue);font-size:17px}
       e.preventDefault();
       clearStatus();
 
+      var role = elRole ? elRole.value : '';
       var name = elName.value.trim();
-      var email = elEmail.value.trim();
-      var phone = [digits(elP1), digits(elP2), digits(elP3)].filter(Boolean).join('-');
-      var message = elMsg.value.trim();
+      var english = englishValue();
+      var contact = elContact.value.trim();
+      var question = elQuestion.value.trim();
 
       var missing = [];
-      if (!name) missing.push('성명');
-      if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) missing.push('이메일');
-      if (digits(elP1).length < 3) missing.push('연락처');
-      if (!message) missing.push('문의내용');
+      if (!contact) missing.push('카톡 ID 또는 연락처');
       if (!elConsent.checked) missing.push('개인정보 수집 및 이용 동의');
 
       if (missing.length){
@@ -1477,16 +1675,20 @@ tfoot td:last-child{color:var(--blue);font-size:17px}
         return;
       }
 
-      /* Web3Forms 스펙: access_key 필수, email은 답장 받을 주소(Reply-To)로 쓰입니다. */
+      /* Web3Forms 스펙: access_key 필수. email은 답장 받을 주소(Reply-To)로 쓰입니다.
+         연락처 칸에 이메일 주소를 적어준 경우에만 email로도 함께 보냅니다. */
       var payload = {
         access_key: WEB3FORMS_ACCESS_KEY,
         subject: FORM_SUBJECT,
         from_name: FROM_NAME,
-        name: name,
-        email: email,
-        phone: phone,
-        message: message
+        name: (role ? '[' + role + '] ' : '') + (name || '이름 미입력'),
+        '지원자 구분': role || '미선택',
+        '이름': name || '미입력',
+        '영어 성적 여부': english || '미선택',
+        '카톡 ID 또는 연락처': contact,
+        '궁금한 점': question || '(없음)'
       };
+      if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact)) payload.email = contact;
 
       var btnLabel = submitBtn.textContent;
       submitBtn.disabled = true;
@@ -1530,7 +1732,7 @@ tfoot td:last-child{color:var(--blue);font-size:17px}
       .catch(function(){
         /* 네트워크 실패(서버에 닿지 못함) → 메일 예비 안내 */
         done();
-        showMailFallback(name, email, phone, message);
+        showMailFallback(role, name, english, contact, question);
       });
     });
   }
