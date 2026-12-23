@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://megamedi.co.kr/sitemap.xml
